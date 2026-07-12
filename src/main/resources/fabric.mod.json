@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "better-survival-experience",
+	"version": "${version}",
+	"name": "Better Survival Experience",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/better-survival-experience/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.bse.BetterSurvivalExperience"
+		],
+		"client": [
+			"com.bse.client.BetterSurvivalExperienceClient"
+		],
+		"fabric-datagen": [
+			"com.bse.client.BetterSurvivalExperienceDataGenerator"
+		]
+	},
+	"mixins": [
+		"better-survival-experience.mixins.json",
+		{
+			"config": "better-survival-experience.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
