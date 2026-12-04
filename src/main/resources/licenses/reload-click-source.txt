@@ -1,0 +1,5 @@
+Reload click: Kenney, Interface Sounds (1.0), Audio/click_002.ogg
+Source: https://opengameart.org/content/interface-sounds
+Download: https://opengameart.org/sites/default/files/kenney_interfaceSounds.zip
+License: CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Original audio unchanged; renamed to item/gun/reload_click.ogg.

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_stock": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "advanced-survival:gun_stock"
+          }
+        ]
+      }
+    },
+    "has_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "advanced-survival:rifle"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_stock",
+      "has_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "advanced-survival:rifle"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "ingredient": "advanced-survival:raw_mixed_steel",
+  "result": {
+    "id": "advanced-survival:mixed_steel_ingot",
+    "count": 1
+  }
+}

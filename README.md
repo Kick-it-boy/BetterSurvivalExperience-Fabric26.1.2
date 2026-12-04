@@ -1,4 +1,4 @@
-# Better Survival Experience
+# Advanced Survival
 
 ## Setup
 

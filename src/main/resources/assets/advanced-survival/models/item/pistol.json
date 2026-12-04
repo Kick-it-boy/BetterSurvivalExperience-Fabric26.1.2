@@ -1,0 +1,42 @@
+{
+  "parent": "advanced-survival:item/gun_handheld",
+  "textures": {
+    "layer0": "advanced-survival:item/pistol"
+  },
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        135,
+        -45
+      ],
+      "translation": [
+        1.13,
+        3.2,
+        1.13
+      ],
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        -45,
+        45
+      ],
+      "translation": [
+        1.13,
+        3.2,
+        1.13
+      ],
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "advanced-survival:mixed_steel_ingot"
+  ],
+  "result": {
+    "id": "advanced-survival:steel_alloy_nugget",
+    "count": 9
+  }
+}

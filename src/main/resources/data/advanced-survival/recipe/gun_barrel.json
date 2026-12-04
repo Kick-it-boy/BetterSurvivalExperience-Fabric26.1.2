@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " C ",
+    "III"
+  ],
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "I": "advanced-survival:steel_alloy_nugget"
+  },
+  "result": {
+    "id": "advanced-survival:gun_barrel",
+    "count": 2
+  }
+}

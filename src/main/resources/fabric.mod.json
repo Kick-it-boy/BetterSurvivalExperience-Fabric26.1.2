@@ -1,8 +1,8 @@
 {
 	"schemaVersion": 1,
-	"id": "better-survival-experience",
+	"id": "advanced-survival",
 	"version": "${version}",
-	"name": "Better Survival Experience",
+	"name": "Advanced Survival",
 	"description": "This is an example description! Tell everyone what your mod is about!",
 	"authors": [
 		"Me!"
@@ -12,23 +12,23 @@
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
 	"license": "CC0-1.0",
-	"icon": "assets/better-survival-experience/icon.png",
+	"icon": "assets/advanced-survival/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.bse.BetterSurvivalExperience"
+			"com.bse.AdvancedSurvival"
 		],
 		"client": [
-			"com.bse.client.BetterSurvivalExperienceClient"
+			"com.bse.client.AdvancedSurvivalClient"
 		],
 		"fabric-datagen": [
-			"com.bse.client.BetterSurvivalExperienceDataGenerator"
+			"com.bse.client.AdvancedSurvivalDataGenerator"
 		]
 	},
 	"mixins": [
-		"better-survival-experience.mixins.json",
+		"advanced-survival.mixins.json",
 		{
-			"config": "better-survival-experience.client.mixins.json",
+			"config": "advanced-survival.client.mixins.json",
 			"environment": "client"
 		}
 	],

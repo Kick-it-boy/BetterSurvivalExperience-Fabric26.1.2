@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "FGN"
+  ],
+  "key": {
+    "F": "minecraft:flint",
+    "G": "minecraft:gunpowder",
+    "N": "advanced-survival:steel_alloy_nugget"
+  },
+  "result": {
+    "id": "advanced-survival:bullet",
+    "count": 32
+  }
+}

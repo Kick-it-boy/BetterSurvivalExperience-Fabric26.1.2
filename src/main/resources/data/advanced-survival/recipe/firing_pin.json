@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "III"
+  ],
+  "key": {
+    "I": "advanced-survival:steel_alloy_nugget"
+  },
+  "result": {
+    "id": "advanced-survival:firing_pin",
+    "count": 1
+  }
+}

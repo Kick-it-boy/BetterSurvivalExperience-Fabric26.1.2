@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_nugget": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "advanced-survival:steel_alloy_nugget"
+          }
+        ]
+      }
+    },
+    "has_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "advanced-survival:bullet"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_nugget",
+      "has_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "advanced-survival:bullet"
+    ]
+  }
+}

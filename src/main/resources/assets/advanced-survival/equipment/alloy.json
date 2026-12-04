@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "advanced-survival:alloy"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "advanced-survival:alloy"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "advanced-survival:alloy"
+      }
+    ]
+  }
+}

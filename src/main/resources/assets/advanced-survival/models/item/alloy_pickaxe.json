@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "advanced-survival:item/alloy_pickaxe"
+  }
+}

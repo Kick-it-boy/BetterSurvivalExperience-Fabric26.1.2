@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:raw_iron",
+    "minecraft:raw_copper"
+  ],
+  "result": {
+    "id": "advanced-survival:raw_mixed_steel",
+    "count": 2
+  }
+}

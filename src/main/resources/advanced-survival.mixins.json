@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "com.bse.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "ExampleMixin",
+    "BerryJuiceBrewingMixin",
+    "BrewingPotionSlotMixin",
+    "BrewingBottleAutomationMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

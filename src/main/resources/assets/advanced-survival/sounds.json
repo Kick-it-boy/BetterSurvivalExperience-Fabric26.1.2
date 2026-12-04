@@ -1,0 +1,11 @@
+{
+  "item.gun.reload_click": {
+    "subtitle": "subtitles.advanced-survival.gun.reload",
+    "sounds": [
+      {
+        "name": "advanced-survival:item/gun/reload_click",
+        "stream": false
+      }
+    ]
+  }
+}

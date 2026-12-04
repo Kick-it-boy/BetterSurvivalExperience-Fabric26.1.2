@@ -1,0 +1,6 @@
+{
+  "parent": "advanced-survival:item/gun_handheld",
+  "textures": {
+    "layer0": "advanced-survival:item/rifle"
+  }
+}

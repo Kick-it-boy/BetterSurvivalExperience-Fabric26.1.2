@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " I ",
+    "BFG",
+    " I "
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "B": "advanced-survival:gun_barrel",
+    "F": "advanced-survival:firing_pin",
+    "G": "advanced-survival:gun_grip"
+  },
+  "result": {
+    "id": "advanced-survival:pistol",
+    "count": 1
+  }
+}
